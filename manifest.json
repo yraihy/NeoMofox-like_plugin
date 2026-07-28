@@ -1,0 +1,28 @@
+{
+    "name": "like_plugin",
+    "display_name": "点赞工具",
+    "version": "1.2.0",
+    "description": "通过NapCat API给QQ用户资料卡点赞的工具插件，支持指令 /赞我",
+    "author": "yraihy",
+    "license": "MIT",
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "tool",
+            "component_name": "like",
+            "dependencies": [],
+            "enabled": true
+        },
+        {
+            "component_type": "command",
+            "component_name": "赞我",
+            "dependencies": []
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0",
+    "python_dependencies": ["httpx"]
+}
