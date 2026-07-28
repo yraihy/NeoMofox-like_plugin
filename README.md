@@ -57,6 +57,6 @@ like_plugin/
 
 ## 依赖
 
-- Neo-MoFox >= 1.0.0
+- Neo-MoFox
 - httpx
 - NapCat HTTP 服务
